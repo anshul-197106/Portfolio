@@ -219,7 +219,7 @@ function Constellation({ isDark }: { isDark: boolean }) {
     <group>
       <points ref={pointsRef}>
         <bufferGeometry>
-          <bufferAttribute attach="attributes-position" count={count} array={positions} itemSize={3} />
+          <bufferAttribute attach="attributes-position" args={[positions, 3]} count={count} />
         </bufferGeometry>
         <pointsMaterial
           size={isDark ? 0.08 : 0.06}
@@ -232,7 +232,7 @@ function Constellation({ isDark }: { isDark: boolean }) {
       </points>
       <lineSegments ref={linesRef}>
         <bufferGeometry>
-          <bufferAttribute attach="attributes-position" count={linePositions.length / 3} array={linePositions} itemSize={3} />
+          <bufferAttribute attach="attributes-position" args={[linePositions, 3]} count={linePositions.length / 3} />
         </bufferGeometry>
         <lineBasicMaterial color={lineColor} transparent opacity={isDark ? 0.1 : 0.04} />
       </lineSegments>
