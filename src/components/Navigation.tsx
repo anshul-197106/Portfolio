@@ -55,9 +55,20 @@ export default function Navigation() {
 
     return (
         <motion.header
-            style={{ opacity: navOpacity }}
+            style={{
+                opacity: navOpacity,
+                ...(isScrolled
+                    ? {
+                        backgroundColor: isDark
+                            ? "rgba(8, 5, 20, 0.85)"
+                            : "rgba(235, 230, 255, 0.85)",
+                        backdropFilter: "blur(20px) saturate(1.5)",
+                        WebkitBackdropFilter: "blur(20px) saturate(1.5)",
+                    }
+                    : {}),
+            }}
             className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${isScrolled
-                ? "py-3 glass shadow-lg shadow-purple-500/10"
+                ? "py-3 shadow-lg shadow-purple-500/10 border-b border-purple-500/10"
                 : "py-6 bg-transparent"
                 }`}
         >

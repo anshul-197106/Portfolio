@@ -7,10 +7,18 @@ import Education from "@/components/sections/Education";
 import Achievements from "@/components/sections/Achievements";
 import Contact from "@/components/sections/Contact";
 import Footer from "@/components/sections/Footer";
+import ScrollProgress from "@/components/ScrollProgress";
+import CustomCursor from "@/components/CustomCursor";
 
 export default function Home() {
   return (
     <main className="relative min-h-screen overflow-hidden">
+      {/* Custom Cursor */}
+      <CustomCursor />
+
+      {/* Scroll Progress Bar */}
+      <ScrollProgress />
+
       {/* Navigation */}
       <Navigation />
 
