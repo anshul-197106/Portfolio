@@ -145,10 +145,7 @@ export default function Footer() {
         <div className="footer-bottom flex flex-col md:flex-row items-center justify-between gap-4 pt-8">
           {/* Copyright */}
           <p className="text-sm text-muted-foreground flex items-center gap-1">
-            © {currentYear} Anshul Bhuria. Made with
-            <Heart className="w-4 h-4 text-red-500 fill-red-500 inline" />
-            and
-            <Code2 className="w-4 h-4 text-primary inline" />
+            © {currentYear} Anshul Bhuria. 
           </p>
 
           {/* Back to top button */}
